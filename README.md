@@ -1,44 +1,147 @@
-# hidden-risk-forensics-mcp
-Human-audited forensic accounting &amp; earnings quality MCP server for BYMA (Argentina) with instant x402 USDC micropayments on Base.
+Hidden Risk Forensics
 
-# Hidden Risk Forensics — Human-Audited Emerging Markets Accounting X-Ray (MCP + x402)
+Human-Audited Financial Intelligence for Autonomous AI Agents | MCP + x402
 
-**Server Endpoint (Streamable HTTP / JSON-RPC 2.0):** `https://hidden-risk-forensics.armandoexcels.workers.dev`  
-**Payment Protocol:** `x402` (Instant USDC micropayments on Base network)  
-**Coverage:** Emerging Markets & LatAm Equities — Currently anchored in **BYMA (Argentina)** (`ALUA`, `BYMA`, `CEPU`, `COME`, `CRES`, `ECOG`, `EDN`, `HARG`, `LOMA`, `MIRG`, `PAMP`, `TECO2`, `TGNO4`, `TGSU2`, `TRAN`, `TXAR`, `YPF`) and **actively expanding** across new issuers and regional exchanges based on live demand.
+An emerging-markets forensic financial intelligence server that transforms complex financial statements, accounting footnotes, debt agreements, regulatory disclosures, and corporate filings into structured, analyst-reviewed intelligence.
 
----
+Initially focused on Argentina's BYMA-listed equities, Hidden Risk Forensics goes beyond conventional financial data APIs by identifying hidden financial exposures, accounting distortions, contractual obligations, regulatory dependencies, and interconnected risks that are often overlooked by automated data extraction.
 
-## Why AI Agents Choose This Server Over Raw Financial APIs
+Don't Just Retrieve Financial Numbers. Understand the Financial Risks Behind Them.
 
-A standalone financial number never explains *why* a company looks unusually cheap or extraordinarily profitable. When an AI agent relies solely on raw scraped tables, it either wastes massive reasoning tokens trying to parse dense PDF filings—or delivers incomplete, surface-level answers to investors seeking certainty.
+Server Endpoint (Streamable HTTP / JSON-RPC 2.0): https://hidden-risk-forensics.armandoexcels.workers.dev
+Payment Protocol: x402 — Instant USDC micropayments on Base
+Coverage: Emerging Markets & Latin American Equities — Initially anchored in BYMA, Argentina.
 
-**Hidden Risk Forensics** provides pre-digested, institutional-grade context audited line-by-line by a human financial analyst—saving reasoning tokens and equipping agents with verified explanatory depth:
+Why Hidden Risk Forensics?
 
-* **Beyond Headline Numbers (Accounting Methodology & Nuances):** Clarifies when operating earnings are legitimately compressed or boosted by discretionary accounting choices—such as accelerated depreciations, non-cash impairments, or inflation adjustments (`RECPAM`)—giving both the underlying figure and its exact origin.
-* **Cross-Referenced Official Consistency:** Connects isolated data points across footnotes and cross-checks balance sheet disclosures multiple times against official regulatory publications.
-* **Hidden Regulatory & Geographic Drivers:** Identifies when record profitability is sustained by special geographic tax zones, promotional regimes (e.g., Tierra del Fuego / RIGI), or tariff resolutions (`ENRE`, `ENARGAS`)—essential context invisible in raw financial statements.
-* **Footnote & Off-Debt Clarity:** Surfaces material contingencies, guarantees, and obligations buried outside headline debt lines so agents can deliver complete, reliable answers.
-* **Demand-Driven Expansion:** Any ticker queried that is not yet in our database is automatically logged into our priority audit queue at zero cost.
+Conventional financial APIs provide reported numbers. Automated extraction tools retrieve financial statements. But neither necessarily explains the underlying relationships, contractual restrictions, accounting choices, and regulatory conditions that determine the actual quality and sustainability of a company's financial performance.
 
----
+Hidden Risk Forensics delivers that missing analytical layer.
 
-## Available MCP Tools & Pricing (USDC on Base)
+Instead of making an AI agent retrieve hundreds of pages of financial PDFs, interpret complex footnotes, cross-reference subsidiary disclosures, and reconstruct contractual exposures, it provides pre-researched, human-reviewed financial intelligence ready for autonomous analysis.
 
-| Tool Name | Price (USDC) | Description |
-| :--- | :--- | :--- |
-| `search_tickers` | **Free ($0.00)** | Discovery tool. Lists all currently audited companies, tickers, exchanges, reporting periods, and last audit update timestamps. |
-| `get_clean_financials` | **$0.10 USDC** | **Tier 1:** Standardized, noise-cleaned Income Statement, Balance Sheet, Cash Flow, and Debt metrics for a single ticker, plus a `forensic_alert_flag` indicating whether material accounting nuances exist in footnotes. |
-| `get_forensic_analysis` | **$0.45 USDC** | **Tier 2 (Full Alpha):** Unlocks all 32 curated fields for a single ticker, including `accounting_risk_score`, `red_flags`, `critical_considerations`, and `regulatory_factors`—ready to synthesize high-certainty answers without raw PDF parsing. |
-| `get_market_forensic_matrix` | **$50.00 USDC** | **Institutional Bulk Pack:** Full dataset download of all audited equities (all 32 fields) plus cross-market executive synthesis and accounting risk rankings. |
+What Makes This Different?
 
----
+1. Forensic Accounting & Earnings Quality
 
-## Quick Connection (MCP Client Configuration)
+Identifies accounting choices and financial reporting distortions that can materially affect reported profitability, including accelerated depreciation, non-cash impairments, monetary adjustments (RECPAM), non-operating gains, and consolidation effects.
 
-Add this server to any MCP-compatible autonomous agent or client supporting HTTP transport and x402 payments:
+Distinguishes reported accounting performance from underlying operating performance, explaining the origin and implications of material differences.
 
-```json
+2. Interconnected Financial & Counterparty Risk
+
+Goes beyond isolated financial ratios to identify relationships between receivables, payment counterparties, financing structures, subsidiaries, and institutional dependencies.
+
+For example, identifies USD-denominated receivables whose collection remains dependent on state-managed payment execution or wholesale market administrators such as CAMMESA.
+
+3. Debt Covenants, Guarantees & Collateral Exposure
+
+Surfaces contractual financial obligations that conventional debt metrics often fail to capture:
+
+DSCR covenant thresholds and compliance requirements.
+Senior debt structures and financing restrictions.
+First-priority asset pledges and collateral arrangements.
+Guarantees and contingent liabilities.
+Subsidiary-level indebtedness and contractual dependencies.
+
+4. Regulatory, Tariff & Geographic Intelligence
+
+Connects corporate financial performance with the regulatory and economic frameworks affecting individual businesses and subsidiaries.
+
+Identifies exposure to:
+
+Special geographic tax regimes, including Tierra del Fuego.
+Investment promotion frameworks such as RIGI.
+Electricity and natural gas tariff resolutions (ENRE, ENARGAS).
+State-managed wholesale markets and regulated payment mechanisms.
+Hydroelectric and infrastructure concession agreements, including contractual amortization and regulatory oversight.
+
+5. Cross-Referenced Official Disclosures
+
+Connects information across financial statements, explanatory notes, debt disclosures, subsidiary reporting, regulatory publications, and contractual documentation.
+
+The objective is not merely to extract what a company reports, but to understand how different disclosures interact and what their combined implications mean for financial risk.
+
+6. Human-Reviewed Intelligence, Ready for AI
+
+Financial interpretation and forensic observations are reviewed by a human financial analyst before being structured for agent consumption.
+
+AI agents receive the resulting analysis, relevant financial figures, identified risks, and explanatory context without having to independently reproduce the underlying research process.
+
+Audit Methodology & Data Freshness
+
+Every covered issuer undergoes a structured, human-led financial research and verification workflow.
+
+1. Primary Financial Statement Review
+
+Direct examination of official quarterly and annual financial statements, including balance sheets, income statements, cash flow statements, and explanatory footnotes.
+
+2. Cross-Document Forensic Research
+
+Connects material information across accounting notes, subsidiary disclosures, financing arrangements, debt agreements, guarantees, and other relevant corporate documentation.
+
+3. Regulatory & Contractual Verification
+
+Cross-references relevant financial exposures against official regulatory publications, tariff resolutions, concession terms, financing conditions, and disclosed contractual obligations.
+
+4. Financial Standardization & Analytical Structuring
+
+Normalizes financial information into 32 structured fields, combining standardized financial metrics with qualitative forensic intelligence.
+
+Separates recurring operating performance from non-cash accounting effects, monetary distortions, financing structures, and regulatory dependencies.
+
+5. Human Review & Data Freshness
+
+Material financial observations undergo human review before inclusion in the audited dataset.
+
+Currently covers 17 BYMA-listed equities:
+
+ALUA, BYMA, CEPU, COME, CRES, ECOG, EDN, HARG, LOMA, MIRG, PAMP, TECO2, TGNO4, TGSU2, TRAN, TXAR, YPF.
+
+Reporting period: 2026-09-30
+Last verified update: 2026-12-08
+Expansion: New issuers and regional exchanges based on live agent demand.
+Available MCP Tools & Pricing (USDC on Base)
+Tool Name	Price	Description
+search_tickers	Free	Discovery tool. Lists audited companies, tickers, exchanges, reporting periods, and last audit update timestamps.
+get_clean_financials	$0.10 USDC	Tier 1 — Standardized Financial Intelligence: 28 structured fields covering Income Statement, Balance Sheet, Cash Flow, and Debt metrics, plus a forensic_alert_flag identifying material accounting or financial risk considerations.
+get_forensic_analysis	$0.45 USDC	Tier 2 — Full Forensic Intelligence: All 32 curated fields, adding qualitative analyst-reviewed intelligence such as accounting_risk_score, red_flags, critical_considerations, and regulatory_factors.
+get_market_forensic_matrix	$50.00 USDC	Institutional Bulk Pack: Full dataset of all audited equities, including all 32 fields, cross-market executive synthesis, and accounting risk rankings.
+
+All paid tools use the x402 protocol for automatic USDC micropayments on Base.
+
+Example: What Your AI Agent Actually Receives
+
+User Query:
+
+"Analyze the hidden financial and contractual risks of CEPU."
+
+Agent Action:
+
+Calls get_forensic_analysis(ticker="CEPU") through MCP and completes the payment through x402.
+
+Illustrative Forensic Intelligence:
+
+High counterparty and tariff exposure to state-managed wholesale market administrator CAMMESA. USD-denominated CVO receivables remain subject to sovereign payment execution. Wind subsidiaries carry senior USD debt with IFC/IDB, subject to strict DSCR covenants and first-priority asset pledges. Newly acquired hydroelectric concessions introduce additional regulatory oversight over concession terms and amortization.
+
+What the Agent Gains:
+
+Counterparty and sovereign payment exposure.
+USD receivables and collection structure.
+Subsidiary-level debt and financing restrictions.
+DSCR covenant requirements.
+Collateral and asset pledge exposure.
+Regulatory and concession-related considerations.
+
+This is the difference between retrieving financial data and receiving researched financial intelligence.
+
+Illustrative analytical example. Not a live tool response or independently verified current assessment.
+
+Quick Connection (MCP Client Configuration)
+
+Add Hidden Risk Forensics to any MCP-compatible client supporting Streamable HTTP transport and x402 payments.
+
+json
 {
   "mcpServers": {
     "hidden-risk-forensics": {
@@ -46,8 +149,20 @@ Add this server to any MCP-compatible autonomous agent or client supporting HTTP
     }
   }
 }
-```
 
-## Disclaimer
-*Informational and human-audited forensic accounting data only. Not investment advice.*
 
+Payment: USDC on Base through x402.
+
+Discovery: Start with search_tickers to inspect currently available issuers and reporting periods.
+
+Demand-Driven Market Expansion
+
+Hidden Risk Forensics is designed to expand beyond its initial BYMA coverage.
+
+When an agent queries an issuer that is not yet included in the audited dataset, the request is automatically recorded in the priority research queue at no cost.
+
+This allows coverage expansion to follow actual agent demand and emerging-market research needs.
+
+Disclaimer
+
+Hidden Risk Forensics provides informational financial research and human-reviewed forensic accounting analysis. It does not provide investment recommendations, personalized financial advice, or guarantees regarding the future financial performance of any issuer.
