@@ -8,9 +8,9 @@ Initially focused on Argentina's BYMA-listed equities, Hidden Risk Forensics goe
 
 Don't Just Retrieve Financial Numbers. Understand the Financial Risks Behind Them.
 
-Server Endpoint (Streamable HTTP / JSON-RPC 2.0): https://hidden-risk-forensics.armandoexcels.workers.dev
-Payment Protocol: x402 — Instant USDC micropayments on Base
-Coverage: Emerging Markets & Latin American Equities — Initially anchored in BYMA, Argentina.
+- **Server Endpoint (HTTP POST / JSON-RPC 2.0):** `https://hidden-risk-forensics.armandoexcels.workers.dev`
+- **Payment Protocol:** x402 v2 — Instant USDC micropayments on Base Mainnet (`eip155:8453`)
+- **Coverage:** Emerging Markets & Latin American Equities — Initially anchored in BYMA, Argentina.
 
 Why Hidden Risk Forensics?
 
@@ -102,13 +102,15 @@ Reporting period: 2026-09-30
 Last verified update: 2026-12-08
 Expansion: New issuers and regional exchanges based on live agent demand.
 Available MCP Tools & Pricing (USDC on Base)
-Tool Name	Price	Description
-search_tickers	Free	Discovery tool. Lists audited companies, tickers, exchanges, reporting periods, and last audit update timestamps.
-get_clean_financials	$0.10 USDC	Tier 1 — Standardized Financial Intelligence: 28 structured fields covering Income Statement, Balance Sheet, Cash Flow, and Debt metrics, plus a forensic_alert_flag identifying material accounting or financial risk considerations.
-get_forensic_analysis	$0.45 USDC	Tier 2 — Full Forensic Intelligence: All 32 curated fields, adding qualitative analyst-reviewed intelligence such as accounting_risk_score, red_flags, critical_considerations, and regulatory_factors.
-get_market_forensic_matrix	$50.00 USDC	Institutional Bulk Pack: Full dataset of all audited equities, including all 32 fields, cross-market executive synthesis, and accounting risk rankings.
 
-All paid tools use the x402 protocol for automatic USDC micropayments on Base.
+Tool Name	Price	Description
+search_tickers	Free	Discovery tool. Lists all audited companies with basic metadata (ticker, company_name, exchange, currency, period_end_date, period_type, book_value_per_share, last_updated) and accounting_risk_score.
+
+get_clean_financials	$0.10 USDC	Tier 1 — Standardized Financial Intelligence: Returns all standardized, noise-cleaned financial metrics for a single ticker (Income Statement, Balance Sheet, Debt, and sector-specific metrics), excluding qualitative forensic notes. Free if ticker is not yet audited (logs priority audit request).
+
+get_forensic_analysis	$0.45 USDC	Tier 2 — Full Forensic Intelligence: Returns the complete audited record for a single ticker, unlocking all analyst-reviewed qualitative intelligence (red_flags, critical_considerations, regulatory_factors, and forensic_alert_flag). Free if ticker is not yet audited.
+get_market_forensic_matrix	$50.00 USDC	Institutional Bulk Pack: Full dataset download of all audited companies across all covered markets and sectors, including complete standardized financial metrics and qualitative forensic notes.
+
 
 Example: What Your AI Agent Actually Receives
 
@@ -133,15 +135,13 @@ DSCR covenant requirements.
 Collateral and asset pledge exposure.
 Regulatory and concession-related considerations.
 
-This is the difference between retrieving financial data and receiving researched financial intelligence.
+Illustrative analytical example.
 
-Illustrative analytical example. Not a live tool response or independently verified current assessment.
+### Quick Connection (MCP Client Configuration)
 
-Quick Connection (MCP Client Configuration)
+Add **Hidden Risk Forensics** to any MCP-compatible client supporting HTTP POST (JSON-RPC 2.0) transport and x402 v2 payments.
 
-Add Hidden Risk Forensics to any MCP-compatible client supporting Streamable HTTP transport and x402 payments.
-
-json
+```json
 {
   "mcpServers": {
     "hidden-risk-forensics": {
@@ -149,11 +149,11 @@ json
     }
   }
 }
+```
 
+- **Payment:** USDC on Base Mainnet (`eip155:8453`) via **x402 v2**.
+- **Discovery:** Start with `search_tickers` to inspect currently available issuers, reporting periods, and `accounting_risk_score`.
 
-Payment: USDC on Base through x402.
-
-Discovery: Start with search_tickers to inspect currently available issuers and reporting periods.
 
 Demand-Driven Market Expansion
 
