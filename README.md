@@ -86,7 +86,7 @@ Cross-references relevant financial exposures against official regulatory public
 
 4. Financial Standardization & Analytical Structuring
 
-Normalizes financial information into 32 structured fields, combining standardized financial metrics with qualitative forensic intelligence.
+Normalizes financial information into structured fields, combining standardized financial metrics with qualitative forensic intelligence.
 
 Separates recurring operating performance from non-cash accounting effects, monetary distortions, financing structures, and regulatory dependencies.
 
@@ -137,7 +137,7 @@ Regulatory and concession-related considerations.
 
 Illustrative analytical example.
 
-### Quick Connection (MCP Client Configuration)
+Quick Connection (MCP Client Configuration)
 
 Add **Hidden Risk Forensics** to any MCP-compatible client supporting HTTP POST (JSON-RPC 2.0) transport and x402 v2 payments.
 
