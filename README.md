@@ -1,4 +1,5 @@
-[![Hidden Risk Forensics MCP server](https://glama.ai)](https://glama.ai/mcp/connectors/dev.workers.armandoexcels.hidden-risk-forensics/hidden-risk-forensics)
+[![Listed on Glama MCP](https://shields.io)](https://glama.ai)
+[![x402 Protocol](https://shields.io)](https://workers.dev)
 
 Hidden Risk Forensics
 
