@@ -1,5 +1,5 @@
-[![Listed on Glama MCP](https://shields.io)](https://glama.ai)
-[![x402 Protocol](https://shields.io)](https://workers.dev)
+[![Listed on Glama MCP](https://img.shields.io/badge/Glama_MCP-Grade_A-brightgreen)](https://glama.ai/mcp/connectors/dev.workers.armandoexcels.hidden-risk-forensics/hidden-risk-forensics)
+[![x402 Protocol](https://img.shields.io/badge/x402_v2-USDC_on_Base-blue)](https://hidden-risk-forensics.armandoexcels.workers.dev/)
 
 Hidden Risk Forensics
 
