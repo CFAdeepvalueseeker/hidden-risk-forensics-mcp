@@ -1,3 +1,5 @@
+[![Hidden Risk Forensics MCP server](https://glama.ai)](https://glama.ai/mcp/connectors/dev.workers.armandoexcels.hidden-risk-forensics/hidden-risk-forensics)
+
 Hidden Risk Forensics
 
 Human-Audited Financial Intelligence for Autonomous AI Agents | MCP + x402
